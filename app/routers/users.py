@@ -106,10 +106,10 @@ async def change_password(user_id: int, old_password: str, new_password: str, db
     if not user:
         raise HTTPException(status_code=404, detail="Utilisateur introuvable")
 
-    if user.password != old_password:  # ⚠️ comparer avec hash plus tard
+    if user.password != old_password:  
         raise HTTPException(status_code=400, detail="Ancien mot de passe incorrect")
 
-    user.password = new_password  # ⚠️ à remplacer par un hash
+    user.password = new_password  
     await db.commit()
     await db.refresh(user)
 

@@ -5,13 +5,13 @@ from fastapi.middleware.cors import CORSMiddleware # type: ignore
 
 app = FastAPI(
     title="API",
-    description="Backend FastAPI 🚀",
+    description="Backend FastAPI ",
     version="1.0.0",
 )
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],        # Autorise toutes les origines (⚠️ à limiter en prod)
+    allow_origins=["*"],        # Autorise toutes les origines ( à limiter en prod)
     allow_credentials=True,     # Autorise l’envoi de cookies/headers d’authentification
     allow_methods=["*"],        # Autorise toutes les méthodes HTTP (GET, POST, PUT, DELETE…)
     allow_headers=["*"],        # Autorise tous les headers (Content-Type, Authorization…)
